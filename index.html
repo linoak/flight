@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>手電筒</title>
+    <meta name="description" content="簡單易用的手電筒應用程式">
+    <meta name="theme-color" content="#000000">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="手電筒">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- Icons -->
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="icons/icon-512x512.png">
+    <link rel="apple-touch-icon" href="icons/icon-192x192.png">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔦 手電筒</h1>
+            <p class="subtitle">簡單易用的手電筒應用程式</p>
+        </header>
+        
+        <main>
+            <div class="flashlight-container">
+                <div class="flashlight-button" id="flashlightButton">
+                    <div class="flashlight-icon" id="flashlightIcon">💡</div>
+                    <div class="button-text" id="buttonText">點擊開啟手電筒</div>
+                </div>
+            </div>
+            
+            <div class="status-container">
+                <div class="status-text" id="statusText">準備就緒</div>
+                <div class="permission-status" id="permissionStatus"></div>
+            </div>
+            
+            <div class="features">
+                <div class="feature-item">
+                    <span class="feature-icon">📱</span>
+                    <span>支援手機安裝</span>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">⚡</span>
+                    <span>快速開啟</span>
+                </div>
+                <div class="feature-item">
+                    <span class="feature-icon">🔋</span>
+                    <span>省電模式</span>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>點擊下方按鈕將應用程式安裝到手機首頁</p>
+            <button class="install-button" id="installButton" style="display: none;">
+                安裝應用程式
+            </button>
+        </footer>
+    </div>
+    
+    <!-- Service Worker -->
+    <script src="sw.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
